@@ -1,0 +1,56 @@
+commit e7f3d305e208baf7b905d2d4df839c8d6082eadc
+Author: LudwigV <ludwigvincent@hotmail.com>
+Date:   Thu Feb 5 21:44:20 2026 -0800
+
+    Add my favorite movie div to index.html
+
+commit 6a6ee2edc19b83d4fbc95e120aa10e524c419f02
+Author: LudwigV <ludwigvincent@hotmail.com>
+Date:   Thu Feb 5 21:42:32 2026 -0800
+
+    Add my favorite food div to index.html
+
+commit fff42dfedab3b4e9f4b1ca85b73f1901c6779869
+Author: LudwigV <ludwigvincent@hotmail.com>
+Date:   Thu Feb 5 21:37:43 2026 -0800
+
+    Add README.md
+
+commit e6dda96b55b37c6ca38748d53683d688e2a64a24
+Author: LudwigV <ludwigvincent@hotmail.com>
+Date:   Thu Feb 5 21:52:38 2026 -0800
+
+    Add name and hobby to index.html
+
+commit e1ceb1ed015736d342245dbdd39f147122af663e
+Author: LudwigV <ludwigvincent@hotmail.com>
+Date:   Thu Feb 5 21:44:20 2026 -0800
+
+    Add my favorite movie div to index.html
+
+commit ca04609e0fcd33cb9c2ccdc305d611e20efccde5
+Author: LudwigV <ludwigvincent@hotmail.com>
+Date:   Thu Feb 5 21:37:43 2026 -0800
+
+    Add README.md
+
+commit 9da555c99a05bd5246ef6e086f929d081f9f0e09
+Merge: 1d2bfc0 7682a28
+Author: LudwigV <ludwigvincent@hotmail.com>
+Date:   Thu Feb 5 21:33:24 2026 -0800
+
+    Merge pull request #1 from LudwigV/info-fill
+    
+    Fill in the blanks in index.html
+
+commit 7682a2800395c8d3f945887a554767b621c6a245
+Author: LudwigV <ludwigvincent@hotmail.com>
+Date:   Thu Feb 5 21:19:16 2026 -0800
+
+    fill in the blanks in index.html
+
+commit 1d2bfc0c7ca5c63bb12bd6add9fed720c852ae70
+Author: JValenzuela1 <74166160+JValenzuela1@users.noreply.github.com>
+Date:   Wed Aug 28 01:13:39 2024 -0700
+
+    Added index.html
